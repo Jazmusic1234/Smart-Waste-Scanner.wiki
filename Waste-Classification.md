@@ -4,4 +4,4 @@
 
 ## Setup
 
-## How to Run Program
+## How to Run
