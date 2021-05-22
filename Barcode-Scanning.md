@@ -2,6 +2,6 @@
 
 ## Purpose
 
-## Set up
+## Setup
 
-## How to run code
+## How to Run
