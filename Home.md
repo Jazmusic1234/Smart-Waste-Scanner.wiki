@@ -14,9 +14,7 @@ Steven Gov
 Mihai-alexandru Vaduva
 
 ### UI/UX
-Julia Markel
-Jasmine Chen
+Julia Markel & Jasmine Chen
 
 ### Hardware
-Jasmine Chen
-Mihai-alexandru Vaduva
+Jasmine Chen & Mihai-alexandru Vaduva
