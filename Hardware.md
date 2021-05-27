@@ -29,3 +29,5 @@ Change directory into the source folder.
 Run the live-stream.py program.
 
 `python3 live-stream.py`
+
+Go to the Smart Waste Scanner [website](https://jazmusic1234.github.io/Smart-Waste-Scanner/source/index.html) and navigate to the Scan page to see the video.
