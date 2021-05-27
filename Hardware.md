@@ -19,9 +19,13 @@ The camera module and Raspberry Pi capture a livestream which is then embedded o
 Download or install [Python3](https://realpython.com/installing-python/).
 
 Clone this repository to your local workspace.
+
 `git clone https://github.com/Jazmusic1234/Smart-Waste-Scanner.git`
 
 Change directory into the source folder.
+
 `cd Smart-Waste-Scanner/source`
+
 Run the live-stream.py program.
+
 `python3 live-stream.py`
