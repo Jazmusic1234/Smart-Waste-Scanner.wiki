@@ -9,11 +9,15 @@ The camera module and Raspberry Pi capture a livestream which is then embedded o
 * An old tablet/iPad
 
 ## Setup
-### [Setting Up Your Raspberry Pi with a Static IP Address](https://www.electrondust.com/2017/11/25/setting-raspberry-pi-wifi-static-ip-raspbian-stretch-lite/)
+1. Connect the power cable and ethernet cable to your Raspberry Pi.
 
-### [Connecting An Old Tablet/iPad to Your Raspberry Pi](https://raspberrytips.com/ipad-as-raspberry-pi-monitor/)
+2. [Set Up Your Raspberry Pi with a Static IP Address](https://www.electrondust.com/2017/11/25/setting-raspberry-pi-wifi-static-ip-raspbian-stretch-lite/)
 
-### [Getting Started with Raspberry Pi Camera Module](https://projects.raspberrypi.org/en/projects/getting-started-with-picamera)
+3. [Connect An Old Tablet/iPad to Your Raspberry Pi](https://raspberrytips.com/ipad-as-raspberry-pi-monitor/)
+
+4. [Getting Started with Raspberry Pi Camera Module](https://projects.raspberrypi.org/en/projects/getting-started-with-picamera)
+
+And to house the components of the project, you take an empty box and cut a door in the back so you can place the Raspberry Pi. Then, cut a window in the front to put the camera ribbon through and pin the camera in place. Lastly, cut a slightly diagonal slit in the top of the box for your tablet to sit in. Click [here](https://drive.google.com/drive/folders/1GVg3Qad5ST9IKaczTUfZ8sCfGE-YpYmm?usp=sharing) to see what the finished product looks like.
 
 ## How to Run
 Download or install [Python3](https://realpython.com/installing-python/).
@@ -29,5 +33,7 @@ Change directory into the source folder.
 Run the live-stream.py program.
 
 `python3 live-stream.py`
+
+[Demo video](https://drive.google.com/file/d/1ZGm2u_wvHuNqAMaxdvSKl3YfWqtGQKhX/view?usp=sharing)
 
 Go to the Smart Waste Scanner [website](https://jazmusic1234.github.io/Smart-Waste-Scanner/source/index.html) and navigate to the Scan page to see the video.
