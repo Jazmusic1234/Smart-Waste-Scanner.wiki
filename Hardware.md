@@ -15,6 +15,7 @@ The camera module and Raspberry Pi capture a livestream which is then embedded o
 2. [Set Up Your Raspberry Pi with a Static IP Address](https://www.electrondust.com/2017/11/25/setting-raspberry-pi-wifi-static-ip-raspbian-stretch-lite/)
 
 3. [Connect An Old Tablet/iPad to Your Raspberry Pi](https://raspberrytips.com/ipad-as-raspberry-pi-monitor/)
+![Pi to Tablet](https://github.com/Jazmusic1234/Smart-Waste-Scanner/blob/master/documentation/project_specs/images/Pi_to_tablet.jpg)
 
 4. [Getting Started with Raspberry Pi Camera Module](https://projects.raspberrypi.org/en/projects/getting-started-with-picamera)
 
