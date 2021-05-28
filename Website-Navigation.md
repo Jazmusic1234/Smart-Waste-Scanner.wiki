@@ -1,5 +1,7 @@
 # Website Navigation
 
+Link to site: [Smart Waste Scanner](https://jazmusic1234.github.io/Smart-Waste-Scanner/source/index.html)
+
 ## Home Page
 The home page is a minimalistic design intended to direct the user to scan a piece of trash.
 
