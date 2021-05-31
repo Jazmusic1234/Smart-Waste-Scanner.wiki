@@ -8,12 +8,18 @@ To run this program, [Python 3](https://www.python.org/downloads/) is needed. Ad
 - [OpenCV](https://pypi.org/project/opencv-python/)
 - [Pyzbar](https://pypi.org/project/pyzbar/)
 - [Numpy](https://numpy.org/install/)
+- [Google Translate](https://pypi.org/project/googletrans/)
 
-To make it easier, you can run the following commands
+To make it easier, you can run the following commands:
 ```bash
 pip3 install cv2
 pip3 install pyzbar
 pip3 install numpy
+```
+
+As for Google Translate, unfortunately, there has been a lot of trouble running the package on Python. Running the following command will help install the package and run it successfully. 
+```bash
+pip3 install googletrans==3.1.0a0
 ```
 
 ## How to Run
