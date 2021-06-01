@@ -38,4 +38,4 @@ Run the server2.py program.
 
 `python3 server2.py`
 
-Go to the Smart Waste Scanner [website](https://jazmusic1234.github.io/Smart-Waste-Scanner/source/index.html) and navigate to the Scan page to see the video.
+Go to the Smart Waste Scanner [local url](192.168.1.50:8080) and navigate to the Scan page to see the video.
