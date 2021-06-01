@@ -26,7 +26,7 @@ And to house the components of the project, you take an empty box and cut a door
 ## How to Run
 Download or install [Python3](https://realpython.com/installing-python/).
 
-Clone this repository to your local workspace.
+Clone this repository to your local workspace on the Pi.
 
 `git clone https://github.com/Jazmusic1234/Smart-Waste-Scanner.git`
 
@@ -34,8 +34,8 @@ Change directory into the source folder.
 
 `cd Smart-Waste-Scanner/source`
 
-Run the live-stream.py program.
+Run the server2.py program.
 
-`python3 live-stream.py`
+`python3 server2.py`
 
 Go to the Smart Waste Scanner [website](https://jazmusic1234.github.io/Smart-Waste-Scanner/source/index.html) and navigate to the Scan page to see the video.
