@@ -38,4 +38,4 @@ Run the server2.py program.
 
 `python3 server2.py`
 
-Go to the Smart Waste Scanner [local url](192.168.1.50:8080) and navigate to the Scan page to see the video.
+Go to the Smart Waste Scanner [local url](http://192.168.1.50:8080/) and navigate to the Scan page to see the video.
